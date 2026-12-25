@@ -129,6 +129,32 @@ html, body {
   font-size: 0.9em;
 }
 </style>
+  <style>
+/* VERSIÓN HORIZONTAL */
+html, body { height: auto; min-height: 100%; }
+body { display: flex; }
+
+#widget {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 700px;
+  min-height: 260px;
+  margin: auto;
+  padding: 16px 40px;
+  font-size: 1.1em;
+}
+
+.decor { margin: 8px 0; }
+.lyric { line-height: 1.5; }
+.credit { margin-top: 10px; }
+
+#content::before {
+  top: calc(50% - 105px);
+  left: calc(50% - 105px);
+  width: 210px;
+  height: 210px;
+}
+</style>
 </head>
 
 <body>
